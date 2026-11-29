@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-11-28T23:20:05.574853+00:00",
+  "generated_at": "2026-11-29T04:07:42.424405+00:00",
   "round_name": "Cuartos de Final",
   "matches": [
     {
       "team_a": "France",
       "team_b": "Morocco",
       "most_likely_score": "1-1",
-      "prob_win_a": 0.34885,
-      "prob_draw": 0.27685,
-      "prob_win_b": 0.3743,
-      "prob_advance_a": 0.48240337412708284,
-      "prob_advance_b": 0.5175966258729172,
+      "prob_win_a": 0.3437,
+      "prob_draw": 0.28285,
+      "prob_win_b": 0.37345,
+      "prob_advance_a": 0.4792581747193754,
+      "prob_advance_b": 0.5207418252806246,
       "corners": {
         "expected_corners_a": 5.0,
         "expected_corners_b": 5.0,
         "most_likely_a": 5,
         "most_likely_b": 5,
-        "prob_over_9_5_total": 0.54005
+        "prob_over_9_5_total": 0.53985
       },
       "cards": {
         "expected_total_cards": 4.4,
         "expected_cards_a": 2.2,
         "expected_cards_b": 2.2,
         "most_likely_total": 4,
-        "prob_over_4_5_total": 0.45565,
+        "prob_over_4_5_total": 0.44995,
         "referee_strictness_vs_avg": 1.0
       },
       "referee": null,
@@ -37,24 +37,24 @@
       "team_a": "Spain",
       "team_b": "Belgium",
       "most_likely_score": "2-0",
-      "prob_win_a": 0.7321,
-      "prob_draw": 0.1536,
-      "prob_win_b": 0.1143,
-      "prob_advance_a": 0.8649574669187147,
-      "prob_advance_b": 0.13504253308128533,
+      "prob_win_a": 0.72965,
+      "prob_draw": 0.15385,
+      "prob_win_b": 0.1165,
+      "prob_advance_a": 0.8623175559888908,
+      "prob_advance_b": 0.13768244401110918,
       "corners": {
         "expected_corners_a": 5.0,
         "expected_corners_b": 5.0,
         "most_likely_a": 5,
         "most_likely_b": 5,
-        "prob_over_9_5_total": 0.5407
+        "prob_over_9_5_total": 0.53995
       },
       "cards": {
         "expected_total_cards": 4.4,
         "expected_cards_a": 2.2,
         "expected_cards_b": 2.2,
         "most_likely_total": 4,
-        "prob_over_4_5_total": 0.4485,
+        "prob_over_4_5_total": 0.4457,
         "referee_strictness_vs_avg": 1.0
       },
       "referee": null,
@@ -68,24 +68,24 @@
       "team_a": "Norway",
       "team_b": "England",
       "most_likely_score": "1-2",
-      "prob_win_a": 0.1448,
-      "prob_draw": 0.169,
-      "prob_win_b": 0.6862,
-      "prob_advance_a": 0.17424789410348976,
-      "prob_advance_b": 0.8257521058965103,
+      "prob_win_a": 0.14155,
+      "prob_draw": 0.17315,
+      "prob_win_b": 0.6853,
+      "prob_advance_a": 0.17119187277015177,
+      "prob_advance_b": 0.8288081272298482,
       "corners": {
         "expected_corners_a": 5.0,
         "expected_corners_b": 5.0,
         "most_likely_a": 5,
         "most_likely_b": 5,
-        "prob_over_9_5_total": 0.5497
+        "prob_over_9_5_total": 0.5369
       },
       "cards": {
         "expected_total_cards": 4.4,
         "expected_cards_a": 2.2,
         "expected_cards_b": 2.2,
         "most_likely_total": 4,
-        "prob_over_4_5_total": 0.4527,
+        "prob_over_4_5_total": 0.45005,
         "referee_strictness_vs_avg": 1.0
       },
       "referee": null,
@@ -99,24 +99,24 @@
       "team_a": "Argentina",
       "team_b": "Switzerland",
       "most_likely_score": "2-0",
-      "prob_win_a": 0.7388,
-      "prob_draw": 0.1556,
-      "prob_win_b": 0.1056,
-      "prob_advance_a": 0.8749407863571766,
-      "prob_advance_b": 0.12505921364282335,
+      "prob_win_a": 0.7364,
+      "prob_draw": 0.15675,
+      "prob_win_b": 0.10685,
+      "prob_advance_a": 0.8732878742958791,
+      "prob_advance_b": 0.12671212570412094,
       "corners": {
         "expected_corners_a": 5.0,
         "expected_corners_b": 5.0,
         "most_likely_a": 5,
         "most_likely_b": 5,
-        "prob_over_9_5_total": 0.5417
+        "prob_over_9_5_total": 0.5382
       },
       "cards": {
         "expected_total_cards": 4.4,
         "expected_cards_a": 2.2,
         "expected_cards_b": 2.2,
         "most_likely_total": 4,
-        "prob_over_4_5_total": 0.44795,
+        "prob_over_4_5_total": 0.44995,
         "referee_strictness_vs_avg": 1.0
       },
       "referee": "João Pinheiro",
@@ -131,51 +131,51 @@
   "champions": [
     {
       "team": "Spain",
-      "prob_champion": 0.3545,
-      "prob_reach_semifinal": 0.859,
-      "prob_reach_final": 0.5555
+      "prob_champion": 0.3447,
+      "prob_reach_semifinal": 0.8659,
+      "prob_reach_final": 0.551
     },
     {
       "team": "England",
-      "prob_champion": 0.259,
-      "prob_reach_semifinal": 0.818,
-      "prob_reach_final": 0.5288
+      "prob_champion": 0.271,
+      "prob_reach_semifinal": 0.8421,
+      "prob_reach_final": 0.5384
     },
     {
       "team": "Argentina",
-      "prob_champion": 0.1827,
-      "prob_reach_semifinal": 0.8807,
-      "prob_reach_final": 0.4029
+      "prob_champion": 0.1819,
+      "prob_reach_semifinal": 0.8814,
+      "prob_reach_final": 0.4035
     },
     {
       "team": "Morocco",
-      "prob_champion": 0.1106,
-      "prob_reach_semifinal": 0.5188,
-      "prob_reach_final": 0.2267
+      "prob_champion": 0.1105,
+      "prob_reach_semifinal": 0.5158,
+      "prob_reach_final": 0.2315
     },
     {
       "team": "France",
-      "prob_champion": 0.0724,
-      "prob_reach_semifinal": 0.4812,
-      "prob_reach_final": 0.1807
+      "prob_champion": 0.0734,
+      "prob_reach_semifinal": 0.4842,
+      "prob_reach_final": 0.178
     },
     {
       "team": "Belgium",
-      "prob_champion": 0.01,
-      "prob_reach_semifinal": 0.141,
-      "prob_reach_final": 0.0371
+      "prob_champion": 0.0104,
+      "prob_reach_semifinal": 0.1341,
+      "prob_reach_final": 0.0395
     },
     {
       "team": "Norway",
-      "prob_champion": 0.0079,
-      "prob_reach_semifinal": 0.182,
-      "prob_reach_final": 0.0504
+      "prob_champion": 0.0058,
+      "prob_reach_semifinal": 0.1579,
+      "prob_reach_final": 0.0439
     },
     {
       "team": "Switzerland",
-      "prob_champion": 0.0029,
-      "prob_reach_semifinal": 0.1193,
-      "prob_reach_final": 0.0179
+      "prob_champion": 0.0023,
+      "prob_reach_semifinal": 0.1186,
+      "prob_reach_final": 0.0142
     }
   ]
 }
